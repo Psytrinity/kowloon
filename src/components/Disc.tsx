@@ -8,7 +8,7 @@ interface DiscProps {
 
 function FaceArtwork({ player }: { player: Player }) {
   const [imgFailed, setImgFailed] = useState(false);
-  const src = player === 'green' ? './green.jpg' : './blue.jpg';
+  const src = player === 'green' ? './green.jpg' : './blue.jpg?v=2';
 
   if (!imgFailed) {
     return (
